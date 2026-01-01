@@ -1,0 +1,179 @@
+{
+  "keys": [
+    {
+      "id": 1767258610923,
+      "key_code": "K21ZRVB9SJY0440K",
+      "duration": 7,
+      "status": "unused",
+      "created_at": "2026-01-01T09:10:10.923Z",
+      "used_at": null,
+      "machine_id": null,
+      "expires_at": "2026-01-08T09:10:10.923Z"
+    },
+    {
+      "id": 1767258396030,
+      "key_code": "0KVT5DNGE93OXTJ9",
+      "duration": 1,
+      "status": "used",
+      "created_at": "2026-01-01T09:06:36.030Z",
+      "used_at": "2026-01-01T09:07:05.342Z",
+      "machine_id": "b17f144a-919d-44e3-ba83-1fa0ad806e67",
+      "expires_at": "2026-01-02T09:06:36.030Z"
+    },
+    {
+      "id": 1767257155083,
+      "key_code": "BXD7925M1N7INY5A",
+      "duration": 30,
+      "status": "used",
+      "created_at": "2026-01-01T08:45:55.083Z",
+      "used_at": "2026-01-01T08:46:05.175Z",
+      "machine_id": "test-machine-123",
+      "expires_at": "2026-01-31T08:45:55.083Z"
+    },
+    {
+      "id": 1767257155084,
+      "key_code": "27HTPY2FW9YLEGTQ",
+      "duration": 30,
+      "status": "used",
+      "created_at": "2026-01-01T08:45:55.083Z",
+      "used_at": "2026-01-01T08:51:34.210Z",
+      "machine_id": "b17f144a-919d-44e3-ba83-1fa0ad806e67",
+      "expires_at": "2026-01-31T08:45:55.083Z"
+    },
+    {
+      "id": 1767257155085,
+      "key_code": "U6V7YLHX0BOU2HA3",
+      "duration": 30,
+      "status": "unused",
+      "created_at": "2026-01-01T08:45:55.083Z",
+      "used_at": null,
+      "machine_id": null,
+      "expires_at": "2026-01-31T08:45:55.083Z"
+    },
+    {
+      "id": 1767259144409,
+      "key_code": "PHT02G3ZTVWGJAB1",
+      "duration": 30,
+      "status": "unused",
+      "created_at": "2026-01-01T09:19:04.409Z",
+      "used_at": null,
+      "machine_id": null,
+      "expires_at": "2026-01-31T09:19:04.409Z"
+    },
+    {
+      "id": 1767259158024,
+      "key_code": "3B3Y36G5AFA97TV0",
+      "duration": 30,
+      "status": "used",
+      "created_at": "2026-01-01T09:19:18.024Z",
+      "used_at": "2026-01-01T09:19:18.029Z",
+      "machine_id": "test-machine-001",
+      "expires_at": "2026-01-31T09:19:18.024Z"
+    }
+  ],
+  "users": [
+    {
+      "id": 1,
+      "username": "xpb",
+      "password": "xpb@04103013"
+    }
+  ],
+  "programs": [
+    {
+      "id": 1,
+      "name": "农行专用程序",
+      "path": ".data\\app_core.exe",
+      "created_at": "2026-01-01T09:17:57.614Z"
+    },
+    {
+      "id": 1767259122242,
+      "name": "农行专用程序",
+      "path": ".data\\app_core.exe",
+      "created_at": "2026-01-01T09:18:42.242Z"
+    },
+    {
+      "id": 1767259122246,
+      "name": "工商银行程序",
+      "path": ".data\\icbc_app.exe",
+      "created_at": "2026-01-01T09:18:42.246Z"
+    },
+    {
+      "id": 1767259122250,
+      "name": "建设银行程序",
+      "path": ".data\\ccb_app.exe",
+      "created_at": "2026-01-01T09:18:42.250Z"
+    },
+    {
+      "id": 1767259122254,
+      "name": "招商银行程序",
+      "path": ".data\\cmb_app.exe",
+      "created_at": "2026-01-01T09:18:42.254Z"
+    },
+    {
+      "id": 1767259122256,
+      "name": "交通银行程序",
+      "path": ".data\\boc_app.exe",
+      "created_at": "2026-01-01T09:18:42.256Z"
+    },
+    {
+      "id": 1767259144389,
+      "name": "农行专用程序",
+      "path": ".data\\app_core.exe",
+      "created_at": "2026-01-01T09:19:04.389Z"
+    },
+    {
+      "id": 1767259144392,
+      "name": "工商银行程序",
+      "path": ".data\\icbc_app.exe",
+      "created_at": "2026-01-01T09:19:04.392Z"
+    },
+    {
+      "id": 1767259144396,
+      "name": "建设银行程序",
+      "path": ".data\\ccb_app.exe",
+      "created_at": "2026-01-01T09:19:04.396Z"
+    },
+    {
+      "id": 1767259144400,
+      "name": "招商银行程序",
+      "path": ".data\\cmb_app.exe",
+      "created_at": "2026-01-01T09:19:04.400Z"
+    },
+    {
+      "id": 1767259144403,
+      "name": "交通银行程序",
+      "path": ".data\\boc_app.exe",
+      "created_at": "2026-01-01T09:19:04.403Z"
+    },
+    {
+      "id": 1767259158003,
+      "name": "农行专用程序",
+      "path": ".data\\app_core.exe",
+      "created_at": "2026-01-01T09:19:18.003Z"
+    },
+    {
+      "id": 1767259158008,
+      "name": "工商银行程序",
+      "path": ".data\\icbc_app.exe",
+      "created_at": "2026-01-01T09:19:18.008Z"
+    },
+    {
+      "id": 1767259158012,
+      "name": "建设银行程序",
+      "path": ".data\\ccb_app.exe",
+      "created_at": "2026-01-01T09:19:18.012Z"
+    },
+    {
+      "id": 1767259158015,
+      "name": "招商银行程序",
+      "path": ".data\\cmb_app.exe",
+      "created_at": "2026-01-01T09:19:18.015Z"
+    },
+    {
+      "id": 1767259158018,
+      "name": "交通银行程序",
+      "path": ".data\\boc_app.exe",
+      "created_at": "2026-01-01T09:19:18.018Z"
+    }
+  ]
+}
